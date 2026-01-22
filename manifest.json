@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "ChatGPT Model Auto Selector",
+  "version": "1.0.0",
+  "description": "Auto-select GPT-5.1 Thinking on the ChatGPT root page.",
+  "content_scripts": [
+    {
+      "matches": ["https://chatgpt.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
